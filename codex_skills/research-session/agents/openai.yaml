@@ -1,0 +1,3 @@
+display_name: Research Session
+short_description: Start, resume, and hand off research work with minimal context.
+default_prompt: Prepare a concise research-session handoff for the current repo state.

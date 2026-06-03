@@ -1,0 +1,42 @@
+project:
+  name: "Agentic Research Project"
+  stage: "scaffold"
+  one_line_goal: "Replace this with the research objective."
+
+canonical_docs:
+  agent_rules: "AGENTS.md"
+  workflow: "docs/workflow.md"
+  lifecycle: "docs/repo_lifecycle.md"
+  artifacts: "docs/artifact_conventions.md"
+  decisions: "memory/decision_log.md"
+  current_focus: "memory/current_focus.md"
+  next_steps: "memory/next_steps.md"
+
+memory:
+  startup_files:
+    - "memory/project_brief.md"
+    - "memory/current_focus.md"
+    - "memory/next_steps.md"
+    - "memory/todo.md"
+    - "memory/decision_log.md"
+  journal: "memory/project_journal.md"
+  experiments: "memory/experiment_log.md"
+
+research_lifecycle:
+  idea_inbox: "ideas/inbox.md"
+  threads_root: "threads"
+  papers_root: "papers"
+
+artifacts:
+  runs_root: "artifacts/runs"
+  run_summary_name: "summary.json"
+  evidence_manifest_name: "evidence.yaml"
+
+skills:
+  source_root: "codex_skills"
+  install_script: "python3 scripts/install_codex_skills.py"
+
+commands:
+  context_pack: "python3 scripts/context_pack.py --task '<task>'"
+  handoff: "python3 scripts/prepare_handoff.py"
+  consistency_check: "python3 scripts/check_repo_consistency.py"

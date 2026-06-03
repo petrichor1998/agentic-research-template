@@ -1,0 +1,14 @@
+paper:
+  id: TBD
+  title: TBD
+
+claims:
+  - id: C1
+    text: "Replace with claim text."
+    status: draft
+    evidence:
+      - artifact: "artifacts/runs/..."
+        kind: "metric|figure|table|log|analysis"
+        supports: true
+        note: "What this artifact shows."
+    blockers: []

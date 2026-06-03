@@ -1,0 +1,3 @@
+display_name: Paper Evidence
+short_description: Link paper claims to experiments, artifacts, and figures.
+default_prompt: Audit this paper folder for missing claim evidence.

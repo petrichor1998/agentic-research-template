@@ -1,0 +1,3 @@
+display_name: Repo Consistency
+short_description: Check manifest, docs, memory, papers, threads, and skills for drift.
+default_prompt: Run a repo consistency audit and summarize any drift.
