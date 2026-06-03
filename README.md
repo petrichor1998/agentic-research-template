@@ -6,7 +6,7 @@ The goal is simple: keep ideas, experiments, papers, decisions, and generated ar
 
 ## Start A New Project
 
-Clone or copy this template, then run the scaffold check.
+Clone or copy this template and then run the scaffold check.
 
 Linux, macOS, WSL, or Git Bash:
 
